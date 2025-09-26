@@ -1,0 +1,5 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:Lpzj2R9nsbR2p9i7@naraicargo.le7s2xv.mongodb.net/?retryWrites=true&w=majority&appName=naraicargo",
+    "secretKey" : "mern-secret-key"
+}
